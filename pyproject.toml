@@ -25,6 +25,15 @@ dependencies = [
     "audio-separator[cpu]>=0.47.1",
 ]
 
+[tool.uv]
+# Override moviepy's pillow<12.0 cap to pull in patched Pillow releases.
+override-dependencies = [
+    "pillow>=13.0.0",
+]
+constraint-dependencies = [
+    "starlette>=1.10.0",
+]
+
 [[tool.uv.index]]
 name = "pytorch-cpu"
 url = "https://download.pytorch.org/whl/cpu"
